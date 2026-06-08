@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T17:15:09 IST" name="Default suite" finished-at="2026-06-08T17:15:16 IST" duration-ms="6841">
+    <groups>
+    </groups>
+    <test started-at="2026-06-08T17:15:09 IST" name="Default test" finished-at="2026-06-08T17:15:16 IST" duration-ms="6841">
+      <class name="rAssured.Demo">
+        <test-method signature="getUser()[pri:1, instance:rAssured.Demo@1bd4fdd]" started-at="2026-06-08T17:15:09 IST" name="getUser" finished-at="2026-06-08T17:15:12 IST" duration-ms="3543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+        <test-method signature="createUser()[pri:2, instance:rAssured.Demo@1bd4fdd]" started-at="2026-06-08T17:15:12 IST" name="createUser" finished-at="2026-06-08T17:15:14 IST" duration-ms="1703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="updateUser()[pri:3, instance:rAssured.Demo@1bd4fdd]" started-at="2026-06-08T17:15:14 IST" name="updateUser" finished-at="2026-06-08T17:15:14 IST" depends-on-methods="rAssured.Demo.createUser" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method signature="delete()[pri:4, instance:rAssured.Demo@1bd4fdd]" started-at="2026-06-08T17:15:14 IST" name="delete" finished-at="2026-06-08T17:15:16 IST" duration-ms="1242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete -->
+      </class> <!-- rAssured.Demo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
